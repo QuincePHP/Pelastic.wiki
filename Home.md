@@ -2,6 +2,7 @@
 
 ### Introduction 
 The philosophy of the *Pelastic* project is to provide a human friendly, object oriented way around *elasticsearch*'s DSL.  
+
 *Elasticsearch* contains two main DSLs, the query DSL and the filter DSL, *Pelastic* makes it easy two work with them by treating them as objects in your PHP application.
   
 Also the *Pelastic* project contains an *SqlMonkey* plugin which provides an *SQL* like layer around the DSL(inspired by laravel's ```QueryBuilder``` calss), so it really makes it easy if you want a quick take off. In addition it allows you to perform foundational queries in a really easier way(queries like exact matches, like or wildcard queries, or creating a document inside an index).
